@@ -2,17 +2,21 @@
 
 <p><img src="frontend/public/icon.svg" width="88" alt="MiMotion" /></p>
 
-### MiMotion
+<h3>MiMotion</h3>
+
+<p><img src="https://raw.githubusercontent.com/27Aaron/27Aaron/main/assets/dividers/laser.svg" width="520" alt="" /></p>
 
 **自托管小米运动 / Zepp 自动刷步服务**
 
-多账号管理 · Cron 定时任务 · 自动重登录 · Rust 单二进制与 Docker
+多账号管理 · Cron 定时任务 · 自动重登录 · 消息推送 · Rust 单二进制 / Docker
 
-[![Release][badge-release]][link-release]&nbsp;
-[![CI][badge-ci]][link-ci]&nbsp;
-[![Docker][badge-docker]][link-docker]&nbsp;
-[![Rust][badge-rust]][link-rust]&nbsp;
-[![License][badge-license]][link-license]
+<p>
+  <a href="https://github.com/27Aaron/mimotion/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/27Aaron/mimotion?style=for-the-badge&logo=github&logoColor=F2F2F4&label=release&labelColor=1B1B1D&color=F29A94" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/27Aaron/mimotion?style=for-the-badge&logo=github&logoColor=2B2A2C&label=release&labelColor=F7F2EE&color=CE514F" /><img alt="Release" src="https://img.shields.io/github/v/release/27Aaron/mimotion?style=for-the-badge&logo=github&logoColor=F2F2F4&label=release&labelColor=1B1B1D&color=F29A94" /></picture></a>
+  <a href="https://github.com/27Aaron/mimotion/actions/workflows/check.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/27Aaron/mimotion/check.yml?style=for-the-badge&logo=githubactions&logoColor=8BC799&label=CI&labelColor=1B1B1D&color=F29A94" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/actions/workflow/status/27Aaron/mimotion/check.yml?style=for-the-badge&logo=githubactions&logoColor=3D8051&label=CI&labelColor=F7F2EE&color=CE514F" /><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/27Aaron/mimotion/check.yml?style=for-the-badge&logo=githubactions&logoColor=8BC799&label=CI&labelColor=1B1B1D&color=F29A94" /></picture></a>
+  <a href="https://github.com/27Aaron/mimotion/pkgs/container/mimotion"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/docker-ghcr.io-F29A94?style=for-the-badge&logo=docker&logoColor=7FB8DF&labelColor=1B1B1D" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/docker-ghcr.io-CE514F?style=for-the-badge&logo=docker&logoColor=3D7AA3&labelColor=F7F2EE" /><img alt="Docker" src="https://img.shields.io/badge/docker-ghcr.io-F29A94?style=for-the-badge&logo=docker&logoColor=7FB8DF&labelColor=1B1B1D" /></picture></a>
+  <a href="https://www.rust-lang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rust-1.99%2B-F29A94?style=for-the-badge&logo=rust&logoColor=EE9A74&labelColor=1B1B1D" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Rust-1.99%2B-CE514F?style=for-the-badge&logo=rust&logoColor=BF5E3E&labelColor=F7F2EE" /><img alt="Rust 1.99+" src="https://img.shields.io/badge/Rust-1.99%2B-F29A94?style=for-the-badge&logo=rust&logoColor=EE9A74&labelColor=1B1B1D" /></picture></a>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/license-GPL--3.0-F29A94?style=for-the-badge&logo=opensourceinitiative&logoColor=C2A2E8&labelColor=1B1B1D" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/license-GPL--3.0-CE514F?style=for-the-badge&logo=opensourceinitiative&logoColor=7D5EA0&labelColor=F7F2EE" /><img alt="GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-F29A94?style=for-the-badge&logo=opensourceinitiative&logoColor=C2A2E8&labelColor=1B1B1D" /></picture></a>
+</p>
 
 [功能特性](#功能特性) &nbsp;·&nbsp; [快速开始](#快速开始) &nbsp;·&nbsp; [环境配置](#环境配置) &nbsp;·&nbsp; [相关文档](#相关文档) &nbsp;·&nbsp; [更新记录](CHANGELOG.md)
 
@@ -73,7 +77,7 @@ docker run -d --name mimotion \
 
 ### 预编译二进制与 Nix
 
-- **二进制**：前往 [GitHub Releases][link-release] 下载对应平台压缩包（提供 Linux musl 与 macOS 的 `x86_64` / `arm64` 构建及 `.sha256` 校验文件）。
+- **二进制**：前往 [GitHub Releases](https://github.com/27Aaron/mimotion/releases) 下载对应平台压缩包（提供 Linux musl 与 macOS 的 `x86_64` / `arm64` 构建及 `.sha256` 校验文件）。
 - **Nix**：支持直接运行或作为 NixOS / Home Manager 模块引入：
 
 ```bash
@@ -125,15 +129,3 @@ npm run check
 ## 开源协议
 
 本项目基于 [GNU General Public License v3.0](LICENSE) 开源。
-
-[badge-release]: https://img.shields.io/github/v/release/27Aaron/mimotion?style=for-the-badge&logo=github&logoColor=fff&label=release&labelColor=000000&color=D85A30
-[badge-ci]:      https://img.shields.io/github/actions/workflow/status/27Aaron/mimotion/check.yml?style=for-the-badge&logo=githubactions&logoColor=fff&label=CI&labelColor=000000
-[badge-docker]:  https://img.shields.io/badge/ghcr.io-fff?style=for-the-badge&logo=docker&logoColor=378ADD&label=docker&labelColor=000000&color=378ADD
-[badge-rust]:    https://img.shields.io/badge/1.99%2B-fff?style=for-the-badge&logo=rust&logoColor=7F77DD&label=Rust&labelColor=000000&color=7F77DD
-[badge-license]: https://img.shields.io/badge/GPL--3.0-fff?style=for-the-badge&logo=opensourceinitiative&logoColor=fff&label=license&labelColor=000000&color=1D9E75
-
-[link-release]:  https://github.com/27Aaron/mimotion/releases
-[link-ci]:       https://github.com/27Aaron/mimotion/actions/workflows/check.yml
-[link-docker]:   https://github.com/27Aaron/mimotion/pkgs/container/mimotion
-[link-rust]:     https://www.rust-lang.org/
-[link-license]:  LICENSE
